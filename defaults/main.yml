@@ -1,6 +1,6 @@
 ---
 # defaults file for tea
-tea_ver: 0.11.1
+tea_ver: 0.16.0
 tea_install_dir: /usr/local/bin
 tea_arch_map:
   aarch64: arm64
@@ -78,3 +78,139 @@ tea_checksums:
     linux-arm64: sha256:1c9c90cabdff544193c7dc0c7137adfaf4927f8aff90758e6f2ddc5502de9d21
     # https://gitea.com/gitea/tea/releases/download/v0.11.1/tea-0.11.1-windows-amd64.exe
     windows-amd64: sha256:fddd82b1e1bc41e4844bc1a0455be6f7b22e51536209243e26f16929332d225d
+  '0.12.0':
+    # https://gitea.com/gitea/tea/releases/download/v0.12.0/tea-0.12.0-darwin-amd64
+    darwin-amd64: sha256:e532b3b9f52f8716b651b13402e56857d7c5c6aeb1f4dcff72e8c47f12ec4f7b
+    # https://gitea.com/gitea/tea/releases/download/v0.12.0/tea-0.12.0-darwin-arm64
+    darwin-arm64: sha256:78c1b6e113373e2bb12221b5d1ebc40fd9e7d510eaffac166b382e11c93670ae
+    # https://gitea.com/gitea/tea/releases/download/v0.12.0/tea-0.12.0-linux-amd64
+    linux-amd64: sha256:d3109c53b761fe686b1c8c69e132dd24e4172e8519036a4a049869868b43a070
+    # https://gitea.com/gitea/tea/releases/download/v0.12.0/tea-0.12.0-linux-arm-5
+    linux-arm-5: sha256:f9151c3d8609a616dda86501964b624b15a1a4a44cc3f2255297d80430cbe5b4
+    # https://gitea.com/gitea/tea/releases/download/v0.12.0/tea-0.12.0-linux-arm-6
+    linux-arm-6: sha256:2845f6da9353079cb6ea512b03af690677655d089156b89625dd8dc243a0a0b3
+    # https://gitea.com/gitea/tea/releases/download/v0.12.0/tea-0.12.0-linux-arm-7
+    linux-arm-7: sha256:2b4b94a18d04a300074865b74df10d68574672555396c72b91bdcd2fe7e56c48
+    # https://gitea.com/gitea/tea/releases/download/v0.12.0/tea-0.12.0-linux-arm64
+    linux-arm64: sha256:85c4c122af41cbc29cd144a8817f724dbe3c997c2a48351bdb8d2d53a75b9426
+    # https://gitea.com/gitea/tea/releases/download/v0.12.0/tea-0.12.0-windows-amd64.exe
+    windows-amd64: sha256:e94483860b546eaa0558755165030efc76798588d972cad916a99bdbe101cc02
+  '0.13.0':
+    # https://gitea.com/gitea/tea/releases/download/v0.13.0/tea-0.13.0-darwin-amd64
+    darwin-amd64: sha256:c5a7d62845bfc24995f87fc906cc447af436f931c33c3509209d8a5696b6b6fe
+    # https://gitea.com/gitea/tea/releases/download/v0.13.0/tea-0.13.0-darwin-arm64
+    darwin-arm64: sha256:bfc95762d7a3345074c4ce88310657327ad2e1e607c13745ef7a7ca11bb660c0
+    # https://gitea.com/gitea/tea/releases/download/v0.13.0/tea-0.13.0-linux-amd64
+    linux-amd64: sha256:1577e0a05ed8a21edcc39cc7f298a94df19d39204459f0a6a6c677648268c85a
+    # https://gitea.com/gitea/tea/releases/download/v0.13.0/tea-0.13.0-linux-arm-5
+    linux-arm-5: sha256:770055c3081108582de668360d8f1f4cf0ba536dd4c83839139cd0a5fdb8778b
+    # https://gitea.com/gitea/tea/releases/download/v0.13.0/tea-0.13.0-linux-arm-6
+    linux-arm-6: sha256:50a4558417a14021cdf1e08f0e60b53bf193746b242ef33f9b8e9fd02185b961
+    # https://gitea.com/gitea/tea/releases/download/v0.13.0/tea-0.13.0-linux-arm-7
+    linux-arm-7: sha256:a83c6e734feef52378415f027bd3f969fd06e73f4a32ab4c835769421a8f4ee9
+    # https://gitea.com/gitea/tea/releases/download/v0.13.0/tea-0.13.0-linux-arm64
+    linux-arm64: sha256:41edd6446977575d1817fc9a6f3cb53c3ee1f59d7dd68ba3b2e69a2832245b18
+    # https://gitea.com/gitea/tea/releases/download/v0.13.0/tea-0.13.0-windows-amd64.exe
+    windows-amd64: sha256:6665e32bd546baf3b68d7dca94be0abfe052d428b1e22c56c7d06d7c9accf805
+  '0.14.0':
+    # https://gitea.com/gitea/tea/releases/download/v0.14.0/tea-0.14.0-darwin-amd64
+    darwin-amd64: sha256:5abf1fcb7ebd8d5e07de99bee4429f08ad12c43074fe7792b5e2612b2d070f05
+    # https://gitea.com/gitea/tea/releases/download/v0.14.0/tea-0.14.0-darwin-arm64
+    darwin-arm64: sha256:3833d098f246c53df6d5e15c361a90cf7b67c75613d8010fc2bb71f5b71ef787
+    # https://gitea.com/gitea/tea/releases/download/v0.14.0/tea-0.14.0-linux-amd64
+    linux-amd64: sha256:3680e6844b413bd2eb171294e8b1aeb440cdf7bebcfead2ec36b91c1e334310d
+    # https://gitea.com/gitea/tea/releases/download/v0.14.0/tea-0.14.0-linux-arm-5
+    linux-arm-5: sha256:ecdb0b91897f96ec1e93a7f2436abfba8fce5463c9fb8bb2c8886ff2dfd4d43f
+    # https://gitea.com/gitea/tea/releases/download/v0.14.0/tea-0.14.0-linux-arm-6
+    linux-arm-6: sha256:413e1c9ea9567c2d4adaf792fbc85b4f48ab1b9e8905056606882cd665583dc2
+    # https://gitea.com/gitea/tea/releases/download/v0.14.0/tea-0.14.0-linux-arm-7
+    linux-arm-7: sha256:5412ec9c982045ef60dd8c3e63d79887008874010606ffdb8cb835fde2af0095
+    # https://gitea.com/gitea/tea/releases/download/v0.14.0/tea-0.14.0-linux-arm64
+    linux-arm64: sha256:424303540bb7b6f28a8134d486f721cc59ad70a9d16111cc8394137df7030bba
+    # https://gitea.com/gitea/tea/releases/download/v0.14.0/tea-0.14.0-windows-amd64.exe
+    windows-amd64: sha256:5f5315a8e0e520e92c0fd8f27c027c26717f68c3f4ee5d33c08a75cfa26f1e0e
+  '0.14.1':
+    # https://gitea.com/gitea/tea/releases/download/v0.14.1/tea-0.14.1-darwin-amd64
+    darwin-amd64: sha256:4b6828c7dec67cfbd4b911e9391fc9e32eddeea693025ee99a20c444c251f53a
+    # https://gitea.com/gitea/tea/releases/download/v0.14.1/tea-0.14.1-darwin-arm64
+    darwin-arm64: sha256:52c482b964de63977b5a836b4976f0b098a1dfde6486ca7b8d0a6ee29b4f7945
+    # https://gitea.com/gitea/tea/releases/download/v0.14.1/tea-0.14.1-linux-amd64
+    linux-amd64: sha256:3cf7c5d1c20808c9ba2efb9ac125cee10d969daf398e653ea2b33cde201ea317
+    # https://gitea.com/gitea/tea/releases/download/v0.14.1/tea-0.14.1-linux-arm-5
+    linux-arm-5: sha256:3ef50675dc97aa3dd5cae7198dbe71e7d30485294878968e11855b4b0fbd085b
+    # https://gitea.com/gitea/tea/releases/download/v0.14.1/tea-0.14.1-linux-arm-6
+    linux-arm-6: sha256:487a1fcad0cf0bbadb0dca718871de80a71ab8195ef344db4394955ae1fce554
+    # https://gitea.com/gitea/tea/releases/download/v0.14.1/tea-0.14.1-linux-arm-7
+    linux-arm-7: sha256:5c648d888cc016fd2a95cbeedc3688c7de03fd71c8902c4c14a78d812e7d6bc9
+    # https://gitea.com/gitea/tea/releases/download/v0.14.1/tea-0.14.1-linux-arm64
+    linux-arm64: sha256:0947b07f15fd2dde1768e0eb8c8619f280f45fb08b8895a11b64f6ba94b13dbf
+    # https://gitea.com/gitea/tea/releases/download/v0.14.1/tea-0.14.1-windows-amd64.exe
+    windows-amd64: sha256:f4cb89a18601bd2efb5ef49b6fc75db275c46a0bad09a5d2ecf84ba1147fdf77
+  '0.14.2':
+    # https://gitea.com/gitea/tea/releases/download/v0.14.2/tea-0.14.2-darwin-amd64
+    darwin-amd64: sha256:fba8e4288c6067b6338e07bd6c23c1f020441ef3c2f647dd44a74418225af855
+    # https://gitea.com/gitea/tea/releases/download/v0.14.2/tea-0.14.2-darwin-arm64
+    darwin-arm64: sha256:d7622137aa36e44bf0632fed506b80b2c88e6ef6f25f314fb7688279c8731109
+    # https://gitea.com/gitea/tea/releases/download/v0.14.2/tea-0.14.2-linux-amd64
+    linux-amd64: sha256:be4ab135752825ab223cfa87d30e7f328312a24120b70176b67c1bd4aba19cc3
+    # https://gitea.com/gitea/tea/releases/download/v0.14.2/tea-0.14.2-linux-arm-5
+    linux-arm-5: sha256:effc313dd6e485372ba2e3028d044924c51070719610fddd636dd65045ae8570
+    # https://gitea.com/gitea/tea/releases/download/v0.14.2/tea-0.14.2-linux-arm-6
+    linux-arm-6: sha256:c1b36f8ae736ede5752c664d9d589240c788445ddc0a748858f2d82103514060
+    # https://gitea.com/gitea/tea/releases/download/v0.14.2/tea-0.14.2-linux-arm-7
+    linux-arm-7: sha256:b8c5ebd8493660e556975740058320b79d86031cbea7af250a7aa8285316aaee
+    # https://gitea.com/gitea/tea/releases/download/v0.14.2/tea-0.14.2-linux-arm64
+    linux-arm64: sha256:f201f6ba4136f1129e99e6318af07900c0c16a92030648bd186ff27067b34568
+    # https://gitea.com/gitea/tea/releases/download/v0.14.2/tea-0.14.2-windows-amd64.exe
+    windows-amd64: sha256:51f6e03fb6b7a542c51d3b307075bc5fdc9874c1cc2ced3b2ee5add2da235d88
+  '0.15.0':
+    # https://gitea.com/gitea/tea/releases/download/v0.15.0/tea-0.15.0-darwin-amd64
+    darwin-amd64: sha256:72e62636a9d86e26bebc9fb35df436a89395bafce308253d01598cc0a24bb315
+    # https://gitea.com/gitea/tea/releases/download/v0.15.0/tea-0.15.0-darwin-arm64
+    darwin-arm64: sha256:dc3470b75028a7e63e1166e9468ecd2a87a8d311456f1729fd04b52b335162c2
+    # https://gitea.com/gitea/tea/releases/download/v0.15.0/tea-0.15.0-linux-amd64
+    linux-amd64: sha256:d7e47fbe7809e4db6a6d830989b0e1776ed5943bb08dccbe0ed166e2594126e2
+    # https://gitea.com/gitea/tea/releases/download/v0.15.0/tea-0.15.0-linux-arm-5
+    linux-arm-5: sha256:88e36d91d3c2e90b63d54d75242702b9eb42f5ecfbdce4e3ac4abb5ac50801bf
+    # https://gitea.com/gitea/tea/releases/download/v0.15.0/tea-0.15.0-linux-arm-6
+    linux-arm-6: sha256:139861b0c753ed7a274d5af4da0c3f88f26bcf8f9b8f27acbc72f58a344e7059
+    # https://gitea.com/gitea/tea/releases/download/v0.15.0/tea-0.15.0-linux-arm-7
+    linux-arm-7: sha256:81fc700084a3b5044e6f524711884a896e44281e137fbcf8cf1d776c91a4252e
+    # https://gitea.com/gitea/tea/releases/download/v0.15.0/tea-0.15.0-linux-arm64
+    linux-arm64: sha256:6bdb9a44e0263f104fd396b690e0376d2a27a183abae557452b31e39d6f35ba3
+    # https://gitea.com/gitea/tea/releases/download/v0.15.0/tea-0.15.0-windows-amd64.exe
+    windows-amd64: sha256:77f781de26085b5c1c70f4d27896fcab14c7439cf8fe59da0fcabfdbe26dceb7
+  '0.15.1':
+    # https://gitea.com/gitea/tea/releases/download/v0.15.1/tea-0.15.1-darwin-amd64
+    darwin-amd64: sha256:1548437d4a40f9bff03d3d69932821870aa253e9be8e58ce22c38cc884d3bcc1
+    # https://gitea.com/gitea/tea/releases/download/v0.15.1/tea-0.15.1-darwin-arm64
+    darwin-arm64: sha256:2342bcaccaff2ede5d09f3fc2640ca2ded72aeb16e4062cb26561f73075ce512
+    # https://gitea.com/gitea/tea/releases/download/v0.15.1/tea-0.15.1-linux-amd64
+    linux-amd64: sha256:aac99cc6e650a81ae7b5061f8c75bc0eade4509c828d97b6072e1f0a3bd24357
+    # https://gitea.com/gitea/tea/releases/download/v0.15.1/tea-0.15.1-linux-arm-5
+    linux-arm-5: sha256:cb629afc79c8544940be1f7eb90ae409a9c2fa2b31ff38e49a5e16b55ead3cb2
+    # https://gitea.com/gitea/tea/releases/download/v0.15.1/tea-0.15.1-linux-arm-6
+    linux-arm-6: sha256:e7642ce10f4e20723b72bdae9d46277d2f768d8de5d40f8e55e6bd11473209ba
+    # https://gitea.com/gitea/tea/releases/download/v0.15.1/tea-0.15.1-linux-arm-7
+    linux-arm-7: sha256:801cf23f51e906dea6a4b12b41867fa5955ea75d76e3fba709829757cb3284ec
+    # https://gitea.com/gitea/tea/releases/download/v0.15.1/tea-0.15.1-linux-arm64
+    linux-arm64: sha256:0db109df6696bfe01f9203402f503404692404d4ea9c16a540ecaeecc8e6bab2
+    # https://gitea.com/gitea/tea/releases/download/v0.15.1/tea-0.15.1-windows-amd64.exe
+    windows-amd64: sha256:d59cda2463b9f0b1c29ff69834650ba8d8dfa327a79a38f2cfc6e28f61bcb166
+  '0.16.0':
+    # https://gitea.com/gitea/tea/releases/download/v0.16.0/tea-0.16.0-darwin-amd64
+    darwin-amd64: sha256:792fd7866a79ebb74d6cdbc01af0d8263e1814a0354911cf1e210fbec16f5bfb
+    # https://gitea.com/gitea/tea/releases/download/v0.16.0/tea-0.16.0-darwin-arm64
+    darwin-arm64: sha256:f7f70f57dac1616d17edc0d010469648222642bf3462e09c05bca26b38f3dfdb
+    # https://gitea.com/gitea/tea/releases/download/v0.16.0/tea-0.16.0-linux-amd64
+    linux-amd64: sha256:9c142c8a0b31485eea2387031c1c404f12b7141075eb4ffbd7ced49441590636
+    # https://gitea.com/gitea/tea/releases/download/v0.16.0/tea-0.16.0-linux-arm-5
+    linux-arm-5: sha256:0101788eb31940c93864cdbd0defe90bf6fe367ebc7060e4740176f22b603f0b
+    # https://gitea.com/gitea/tea/releases/download/v0.16.0/tea-0.16.0-linux-arm-6
+    linux-arm-6: sha256:200ae496c85e4f4222bf88dbd47b3ae96420566e1f1036b53ab25d85faa3d920
+    # https://gitea.com/gitea/tea/releases/download/v0.16.0/tea-0.16.0-linux-arm-7
+    linux-arm-7: sha256:93d6d74cab91f2178b5fc09f8b36c485cbeca5d64f6b1c3742bd960a43832928
+    # https://gitea.com/gitea/tea/releases/download/v0.16.0/tea-0.16.0-linux-arm64
+    linux-arm64: sha256:0e14a036322eeb1fc55e266acafeb8490e523ed99f9232034ae74861e2339879
+    # https://gitea.com/gitea/tea/releases/download/v0.16.0/tea-0.16.0-windows-amd64.exe
+    windows-amd64: sha256:3f42442c77ed8fee218186376cb2bfdfc52a4d2d5ecbf08c5552a290d3d08fdd
